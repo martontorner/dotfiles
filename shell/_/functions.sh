@@ -172,6 +172,22 @@ Usage: docker_exec_shell <name>
 }
 alias dxcs='docker_exec_shell'
 
+git_compare() {
+  local base label branch ref ahead behind
+
+  if [ -n "$1" ]; then
+    base=$(git rev-parse --abbrev-ref "$1@{upstream}") || return
+  fi
+
+  git for-each-ref --format='%(refname:short)' refs/heads | while read -r branch; do
+    ref=${base:-$(git rev-parse --abbrev-ref "$branch@{upstream}" 2>/dev/null)}
+    [ -z "$ref" ] && { printf '%s\t%s\t(no upstream)\n' "$label" "$branch"; continue; }
+    read -r behind ahead < <(git rev-list --left-right --count "$ref...$branch")
+    printf '%s\t%s\t+%s\t-%s\n' "$ref" "$branch" "$ahead" "$behind"
+  done | column -t -s $'\t'
+}
+alias gcmp='git_compare'
+
 # Clone a github repo by account and by name
 function github_clone() {
   if [ -z "$2" ]; then
