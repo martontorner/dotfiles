@@ -1,4 +1,5 @@
 {
+  "update.showReleaseNotes": false,
   "zenMode.restore": false,
   "window.commandCenter": false,
   "window.restoreWindows": "none",
@@ -128,6 +129,7 @@
   "explorer.confirmDelete": false,
   "explorer.confirmPasteNative": false,
   "explorer.confirmDragAndDrop": false,
+  "outline.collapseItems": "alwaysCollapse",
   "files.enableTrash": false,
   "files.trimTrailingWhitespace": true,
   "files.autoSave": "onWindowChange",
@@ -233,11 +235,10 @@
   "chat.agentsControl.enabled": false,
   "chat.titleBar.openInAgentsWindow.enabled": false,
   "chat.mcp.gallery.enabled": true,
+  "chat.viewSessions.orientation": "stacked",
   "github.copilot.nextEditSuggestions.enabled": true,
   "github.copilot.nextEditSuggestions.fixes": true,
-  "github.copilot.chat.githubMcpServer.readonly": true,
-  "github.copilot.chat.githubMcpServer.lockdown": true,
   "github.copilot.chat.githubMcpServer.enabled": true,
-  "claudeCode.preferredLocation": "sidebar",
-  "claudeCode.hideOnboarding": true,
+  "github.copilot.chat.githubMcpServer.readonly": true,
+  "github.copilot.chat.githubMcpServer.lockdown": true
 }
