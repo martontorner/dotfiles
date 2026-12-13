@@ -3,7 +3,6 @@ brew 'bat'
 brew 'bat-extras'
 brew 'coreutils'
 brew 'cosign'
-brew 'docker-completion'
 brew 'eza'
 brew 'fzf'
 brew 'git'
@@ -23,6 +22,7 @@ brew 'tmux'
 brew 'tokei'
 brew 'tree'
 brew 'trivy'
+brew 'uv'
 brew 'vim'
 brew 'zsh-autosuggestions'
 brew 'zsh-completions'
@@ -31,14 +31,14 @@ brew 'zsh-syntax-highlighting'
 tap 'anchore/grype', trusted: {
   formula:  "anchore/grype/grype",
 }
-brew 'anchore/grype/grype'
+brew 'grype'
 
 tap 'anchore/syft', trusted: {
   formula:  "anchore/syft/syft",
 }
-brew 'anchore/syft/syft'
+brew 'syft'
 
 tap 'derailed/k9s', trusted: {
   formula:  "derailed/k9s/k9s",
 }
-brew 'derailed/k9s/k9s'
+brew 'k9s'
